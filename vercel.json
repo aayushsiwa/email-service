@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "routes": [
+    {
+      "src": "/api/send",
+      "dest": "/api/send/index.go"
+    },
+    {
+      "src": "/api/health",
+      "dest": "/api/health/index.go"
+    }
+  ]
+}
